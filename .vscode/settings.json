@@ -3,5 +3,6 @@
         "lib/**/*.jar",
         "c:\\Users\\Sushmitha BR\\Downloads\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0.jar"
     ],
-    "liveServer.settings.port": 5501
+    "liveServer.settings.port": 5501,
+    "java.debug.settings.onBuildFailureProceed": true
 }

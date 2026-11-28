@@ -29,7 +29,7 @@ class App{
 
     }
     catch(Exception e){
-        System.out.println("Error");
+        System.out.println("Error" + e);
     }
 
     }
